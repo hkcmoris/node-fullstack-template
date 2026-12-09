@@ -13,6 +13,14 @@ updates:
           - dependency-name: 'typescript'
             update-types:
                 - version-update:semver-major
+      groups:
+          npm-patches:
+              patterns: ['*']
+              update-types: ['patch']
+
+          npm-minors:
+              patterns: ['*']
+              update-types: ['minor']
 
     - package-ecosystem: github-actions
       directory: /
